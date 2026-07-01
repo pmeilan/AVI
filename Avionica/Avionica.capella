@@ -66,15 +66,42 @@
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="06b30d94-cee2-478e-9c34-1f318c015991" name="Activar Aborto Autónomo"/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="95f49ef0-cb50-4eb9-85fd-b48653e60705" name="Recibir Datos de Unidad de Motor"/>
+              id="95f49ef0-cb50-4eb9-85fd-b48653e60705" name="Acondicionar Datos de Unidad de Motor"/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="d7c7797b-021e-40de-82f7-3aca38e60163" name="Recibir Datos de Unidad de Fluidos"/>
+              id="d7c7797b-021e-40de-82f7-3aca38e60163" name="Acondicionar Datos de Unidad de Fluidos"/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="d70ad679-d8f2-42e2-81f3-56c89ac81871" name="Recibir Datos de la Unidad de Potencia"/>
+              id="d70ad679-d8f2-42e2-81f3-56c89ac81871" name="Acondicionar Datos de la Unidad de Potencia"/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="637b1ca1-9f3f-48a1-8bad-95fe6e5558e3" name="Transmitir Datos a la CPV"/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="a67cf045-a9fc-4d37-baf8-3d9422acf503" name="Preparar Trama de Datos"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="7511f768-18e1-48c9-874f-b8c15a783db8" name="Trama de datos" target="#637b1ca1-9f3f-48a1-8bad-95fe6e5558e3"
+              source="#a67cf045-a9fc-4d37-baf8-3d9422acf503"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="b488939b-6852-4993-86ff-8831eb2386ae" name="Señal de Aborto" target="#06b30d94-cee2-478e-9c34-1f318c015991"
+              source="#a53fb068-dbef-455b-83ba-94eabbd1d410"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="e99edc7e-ddc3-477b-96bc-b2eb5f0489c9" name="Trama de anomalías"
+              target="#a67cf045-a9fc-4d37-baf8-3d9422acf503" source="#a53fb068-dbef-455b-83ba-94eabbd1d410"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="513e2c0d-c23f-4a5a-a67e-dd2b8db98965" name="Interaction 4" target="#a53fb068-dbef-455b-83ba-94eabbd1d410"
+              source="#95f49ef0-cb50-4eb9-85fd-b48653e60705"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="3ae01f4b-f0ef-4e9f-bd98-2abd4c4f3f6b" name="Interaction 5" target="#a53fb068-dbef-455b-83ba-94eabbd1d410"
+              source="#d7c7797b-021e-40de-82f7-3aca38e60163"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="4affb1dc-66f4-4cf7-98a8-42eead236af1" name="Interaction 6" target="#a53fb068-dbef-455b-83ba-94eabbd1d410"
+              source="#d70ad679-d8f2-42e2-81f3-56c89ac81871"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="4bcc797a-cd2b-4bd5-9bfc-1d019855acd1" name="Interaction 7" target="#95f49ef0-cb50-4eb9-85fd-b48653e60705"
+              source="#d5ccca16-cc43-4472-a432-ca234be91d81"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="e15cd9a6-fdec-4c5d-a0af-7d3bf7f0efa5" name="Interaction 8" target="#d7c7797b-021e-40de-82f7-3aca38e60163"
+              source="#d5ccca16-cc43-4472-a432-ca234be91d81"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="40076630-01e7-4dd9-b254-35864119c325" name="Interaction 9" target="#d70ad679-d8f2-42e2-81f3-56c89ac81871"
+              source="#d5ccca16-cc43-4472-a432-ca234be91d81"/>
         </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
