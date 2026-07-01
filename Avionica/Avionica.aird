@@ -16,11 +16,11 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.oa:OperationalCapability" href="Avionica.capella#636b1e91-0fb3-451e-a675-8b4220385cba"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_vNY0MHDMEfGrDu9IuN02tw" name="[OAIB] Comunicar" repPath="#_vNYNIHDMEfGrDu9IuN02tw" changeId="1782416133725">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_vNY0MHDMEfGrDu9IuN02tw" name="[OAIB] Comunicar" repPath="#_vNYNIHDMEfGrDu9IuN02tw" changeId="1782921099622">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.oa:OperationalCapability" href="Avionica.capella#4f125fb8-b7c6-4ec6-ac0d-f2ebfe831c49"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_GYNVAnDNEfGrDu9IuN02tw" name="[OAIB] Controlar Salud" repPath="#_GYNVAHDNEfGrDu9IuN02tw" changeId="1782914503819">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_GYNVAnDNEfGrDu9IuN02tw" name="[OAIB] Controlar Salud" repPath="#_GYNVAHDNEfGrDu9IuN02tw" changeId="1782920013080">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.oa:OperationalCapability" href="Avionica.capella#ad7e708f-4071-40ba-8cf9-d26a1e1fb3b6"/>
       </ownedRepresentationDescriptors>
@@ -1270,7 +1270,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_wEA6NnDMEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_wEA6MXDMEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wEA6MnDMEfGrDu9IuN02tw" x="220" y="130" width="163"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wEA6MnDMEfGrDu9IuN02tw" x="780" y="110" width="163"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_wgYGEHDMEfGrDu9IuN02tw" type="2002" element="_wgQxUHDMEfGrDu9IuN02tw">
           <children xmi:type="notation:Node" xmi:id="_wgYtIHDMEfGrDu9IuN02tw" type="5006"/>
@@ -1279,7 +1279,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_wgYtI3DMEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_wgYGEXDMEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wgYGEnDMEfGrDu9IuN02tw" x="500" y="130" width="163"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wgYGEnDMEfGrDu9IuN02tw" x="400" y="213" width="163"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_w2aAcHDMEfGrDu9IuN02tw" type="2002" element="_w2SrsHDMEfGrDu9IuN02tw">
           <children xmi:type="notation:Node" xmi:id="_w2angHDMEfGrDu9IuN02tw" type="5006"/>
@@ -1288,15 +1288,126 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_w2ang3DMEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_w2aAcXDMEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_w2aAcnDMEfGrDu9IuN02tw" x="740" y="120" width="183"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_w2aAcnDMEfGrDu9IuN02tw" x="950" y="350" width="153"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_InuLEHVjEfGWtqxyF44-aA" type="2002" element="_InndYHVjEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_InuyIHVjEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_InuyIXVjEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_InuyInVjEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_InuyI3VjEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_InuLEXVjEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_InuLEnVjEfGWtqxyF44-aA" x="610" y="230" width="163"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_P1muEHVjEfGWtqxyF44-aA" type="2002" element="_P1gncHVjEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_P1nVIHVjEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_P1nVIXVjEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_P1nVInVjEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_P1nVI3VjEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_P1muEXVjEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_P1muEnVjEfGWtqxyF44-aA" x="430" y="370" width="163"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_oABqsHVjEfGWtqxyF44-aA" type="2002" element="_n_6V8HVjEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_oABqs3VjEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_oABqtHVjEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_oABqtXVjEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_oABqtnVjEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_oABqsXVjEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oABqsnVjEfGWtqxyF44-aA" x="180" y="163" width="153"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_vhpCAHVjEfGWtqxyF44-aA" type="2002" element="_vhiUUHVjEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_vhpCA3VjEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_vhpCBHVjEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_vhpCBXVjEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_vhpCBnVjEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_vhpCAXVjEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_vhpCAnVjEfGWtqxyF44-aA" x="650" y="460"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_9oFYQHVjEfGWtqxyF44-aA" type="2002" element="_9n_RoHVjEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_9oFYQ3VjEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_9oF_UHVjEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_9oF_UXVjEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_9oF_UnVjEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_9oFYQXVjEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9oFYQnVjEfGWtqxyF44-aA" x="530" y="110"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_SE7P5HVkEfGWtqxyF44-aA" type="2002" element="_SE1JQHVkEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_SE728HVkEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_SE728XVkEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_SE728nVkEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_SE7283VkEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_SE7P5XVkEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_SE7P5nVkEfGWtqxyF44-aA" x="180" y="260" width="153"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_cM-d8HVkEfGWtqxyF44-aA" type="2002" element="_cM3JMHVkEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_cM-d83VkEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_cM-d9HVkEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_cM-d9XVkEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_cM-d9nVkEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_cM-d8XVkEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cM-d8nVkEfGWtqxyF44-aA" x="700" y="350"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_vNaCUnDMEfGrDu9IuN02tw"/>
+        <edges xmi:type="notation:Edge" xmi:id="_BxgrwHVkEfGWtqxyF44-aA" type="4001" element="_BxYv8HVkEfGWtqxyF44-aA" source="_9oFYQHVjEfGWtqxyF44-aA" target="_wEA6MHDMEfGrDu9IuN02tw">
+          <children xmi:type="notation:Node" xmi:id="_BxhS0HVkEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BxhS0XVkEfGWtqxyF44-aA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Bxh54HVkEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bxh54XVkEfGWtqxyF44-aA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Bxh54nVkEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bxh543VkEfGWtqxyF44-aA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_BxgrwXVkEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_BxgrwnVkEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Bxgrw3VkEfGWtqxyF44-aA" points="[0, 0, -98, 0]$[98, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bxh55HVkEfGWtqxyF44-aA" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bxh55XVkEfGWtqxyF44-aA" id="(0.0,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_gwJHIHVkEfGWtqxyF44-aA" type="4001" element="_gwBLUHVkEfGWtqxyF44-aA" source="_cM-d8HVkEfGWtqxyF44-aA" target="_w2aAcHDMEfGrDu9IuN02tw">
+          <children xmi:type="notation:Node" xmi:id="_gwJHJHVkEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gwJHJXVkEfGWtqxyF44-aA" x="-5" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gwJHJnVkEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gwJHJ3VkEfGWtqxyF44-aA" x="-2" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_gwJHKHVkEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gwJHKXVkEfGWtqxyF44-aA" x="-8" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_gwJHIXVkEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_gwJHInVkEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_gwJHI3VkEfGWtqxyF44-aA" points="[0, 0, -102, 0]$[102, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gwJHKnVkEfGWtqxyF44-aA" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_gwJHK3VkEfGWtqxyF44-aA" id="(0.0,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_lQAktHVkEfGWtqxyF44-aA" type="4001" element="_lP3awHVkEfGWtqxyF44-aA" source="_oABqsHVjEfGWtqxyF44-aA" target="_wgYGEHDMEfGrDu9IuN02tw">
+          <children xmi:type="notation:Node" xmi:id="_lQBLwHVkEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lQBLwXVkEfGWtqxyF44-aA" y="-32"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lQBLwnVkEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lQBLw3VkEfGWtqxyF44-aA" x="-1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_lQBLxHVkEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lQBLxXVkEfGWtqxyF44-aA" x="-3" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_lQAktXVkEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_lQAktnVkEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_lQAkt3VkEfGWtqxyF44-aA" points="[1, -4, -69, -52]$[70, 48, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lQBLxnVkEfGWtqxyF44-aA" id="(0.9933774834437086,0.5294117647058824)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_lQBLx3VkEfGWtqxyF44-aA" id="(0.0,0.5)"/>
+        </edges>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_vNapYHDMEfGrDu9IuN02tw" source="DANNOTATION_CUSTOMIZATION_KEY">
       <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_vNapYXDMEfGrDu9IuN02tw"/>
     </ownedAnnotationEntries>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wD5lcHDMEfGrDu9IuN02tw" name="Empaquetar y Transmitir Telemetría">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wD5lcHDMEfGrDu9IuN02tw" name="Empaquetar y Transmitir Telemetría" incomingEdges="_BxYv8HVkEfGWtqxyF44-aA">
       <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#74e7103a-6e43-4174-8029-9cb34696923f"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#74e7103a-6e43-4174-8029-9cb34696923f"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1307,7 +1418,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wgQxUHDMEfGrDu9IuN02tw" name="Recibir y Decodificar Telecomandos">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wgQxUHDMEfGrDu9IuN02tw" name="Recibir y Decodificar Telecomandos" incomingEdges="_lP3awHVkEfGWtqxyF44-aA">
       <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#4390a9e5-c83a-44de-be2b-ec518deb3d61"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#4390a9e5-c83a-44de-be2b-ec518deb3d61"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1318,7 +1429,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_w2SrsHDMEfGrDu9IuN02tw" name="Escuchar Comandos de Terminación (FTS)">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_w2SrsHDMEfGrDu9IuN02tw" name="Escuchar Comandos de Terminación (FTS)" incomingEdges="_gwBLUHVkEfGWtqxyF44-aA">
       <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7d180a73-fadc-4931-87c8-ba42eef45c64"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7d180a73-fadc-4931-87c8-ba42eef45c64"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1328,6 +1439,116 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_InndYHVjEfGWtqxyF44-aA" name="Proveer señal de seguimiento">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#adaaeada-51d5-46bd-b68b-8a76024e37e5"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#adaaeada-51d5-46bd-b68b-8a76024e37e5"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_InoEcHVjEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_P1gncHVjEfGWtqxyF44-aA" name="Gestionar el Enlace de Seguridad del Range">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#19fe0c59-249d-4346-87cc-7d8674090eb9"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#19fe0c59-249d-4346-87cc-7d8674090eb9"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_P1gncXVjEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_n_6V8HVjEfGWtqxyF44-aA" name="Enviar/Recibir señal de Banda S" outgoingEdges="_lP3awHVkEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7abb9033-b461-47c7-86a5-69496ed5ce4f"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7abb9033-b461-47c7-86a5-69496ed5ce4f"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_n_6V8XVjEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_vhiUUHVjEfGWtqxyF44-aA" name="Emitir señal de Radiofaro">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#c1a8c945-0eb4-44bf-9aff-f9c77bee687e"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#c1a8c945-0eb4-44bf-9aff-f9c77bee687e"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_vhiUUXVjEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_9n_RoHVjEfGWtqxyF44-aA" name="Recibir Trama desde la CPV" outgoingEdges="_BxYv8HVkEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#47c0db87-d344-422f-a7e0-d5e61240df07"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#47c0db87-d344-422f-a7e0-d5e61240df07"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_9n_RoXVjEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_BxYv8HVkEfGWtqxyF44-aA" name="Interaction 11" sourceNode="_9n_RoHVjEfGWtqxyF44-aA" targetNode="_wD5lcHDMEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+      <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#fd155895-47a8-44d3-9b9f-40177772b44b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#fd155895-47a8-44d3-9b9f-40177772b44b"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_BxYv8XVkEfGWtqxyF44-aA" strokeColor="91,64,64">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_BxYv8nVkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_BxYv9HVkEfGWtqxyF44-aA" labelColor="91,64,64"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_BxYv83VkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_SE1JQHVkEfGWtqxyF44-aA" name="Enviar/Recibir señal de banda X">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#cacebfa3-8c2c-400f-b31a-790b35a90164"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#cacebfa3-8c2c-400f-b31a-790b35a90164"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_SE1JQXVkEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_cM3JMHVkEfGWtqxyF44-aA" name="Recibir señal de UHF" outgoingEdges="_gwBLUHVkEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#9e7d87fa-b443-4208-8df4-d82b5e1ac18f"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#9e7d87fa-b443-4208-8df4-d82b5e1ac18f"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_cM3JMXVkEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_gwBLUHVkEfGWtqxyF44-aA" name="Interaction 12" sourceNode="_cM3JMHVkEfGWtqxyF44-aA" targetNode="_w2SrsHDMEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+      <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#a3e0f543-c01f-4f81-8f8f-e8a639a294c9"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#a3e0f543-c01f-4f81-8f8f-e8a639a294c9"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_gwBLUXVkEfGWtqxyF44-aA" strokeColor="91,64,64">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_gwBLUnVkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_gwBLVHVkEfGWtqxyF44-aA" labelColor="91,64,64"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_gwBLU3VkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_lP3awHVkEfGWtqxyF44-aA" name="Interaction 13" sourceNode="_n_6V8HVjEfGWtqxyF44-aA" targetNode="_wgQxUHDMEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+      <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#e935aeb8-975c-44ca-8d6d-f3981da0b972"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#e935aeb8-975c-44ca-8d6d-f3981da0b972"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_lP4B0HVkEfGWtqxyF44-aA" strokeColor="91,64,64">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_lP4B0XVkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_lP4B03VkEfGWtqxyF44-aA" labelColor="91,64,64"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_lP4B0nVkEfGWtqxyF44-aA" labelColor="255,255,255"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
     <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']"/>
     <currentConcern xmi:type="concern:ConcernDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@concerns/@ownedConcernDescriptions.0"/>
@@ -1347,7 +1568,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_HHLT0nDNEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_HHKswXDNEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HHKswnDNEfGrDu9IuN02tw" x="205" y="280" width="173"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HHKswnDNEfGrDu9IuN02tw" x="172" y="280" width="150" height="70"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_HbfW8HDNEfGrDu9IuN02tw" type="2002" element="_HbW0EHDNEfGrDu9IuN02tw">
           <children xmi:type="notation:Node" xmi:id="_HbfW83DNEfGrDu9IuN02tw" type="5006"/>
@@ -1356,7 +1577,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_HbfW9nDNEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_HbfW8XDNEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HbfW8nDNEfGrDu9IuN02tw" x="684" y="170"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HbfW8nDNEfGrDu9IuN02tw" x="858" y="170" width="152"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_HuADQHDNEfGrDu9IuN02tw" type="2002" element="_Ht4HcHDNEfGrDu9IuN02tw">
           <children xmi:type="notation:Node" xmi:id="_HuAqUHDNEfGrDu9IuN02tw" type="5006"/>
@@ -1365,7 +1586,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_HuAqU3DNEfGrDu9IuN02tw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_HuADQXDNEfGrDu9IuN02tw" fontName="Noto Sans Osmanya" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HuADQnDNEfGrDu9IuN02tw" x="951" y="170"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HuADQnDNEfGrDu9IuN02tw" x="1125" y="170"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_v9yAAHF0EfGSdutSzYCueA" type="2002" element="_v9oPAHF0EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_v9yAA3F0EfGSdutSzYCueA" type="5006"/>
@@ -1374,7 +1595,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_v9yABnF0EfGSdutSzYCueA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_v9yAAXF0EfGSdutSzYCueA" fontName="Ubuntu" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_v9yAAnF0EfGSdutSzYCueA" x="455" y="170" width="153"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_v9yAAnF0EfGSdutSzYCueA" x="440" y="170" width="153"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_56tjMHF0EfGSdutSzYCueA" type="2002" element="_56lnYHF0EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_56tjM3F0EfGSdutSzYCueA" type="5006"/>
@@ -1383,7 +1604,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_56uKQnF0EfGSdutSzYCueA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_56tjMXF0EfGSdutSzYCueA" fontName="Ubuntu" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_56tjMnF0EfGSdutSzYCueA" x="455" y="280" width="153"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_56tjMnF0EfGSdutSzYCueA" x="440" y="280" width="153"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_FLmooHF1EfGSdutSzYCueA" type="2002" element="_FLes0HF1EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_FLmoo3F1EfGSdutSzYCueA" type="5006"/>
@@ -1392,7 +1613,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_FLmopnF1EfGSdutSzYCueA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_FLmooXF1EfGSdutSzYCueA" fontName="Ubuntu" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FLmoonF1EfGSdutSzYCueA" x="455" y="390" width="153"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FLmoonF1EfGSdutSzYCueA" x="440" y="400" width="153"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_Lj61kHF1EfGSdutSzYCueA" type="2002" element="_Ljzg0HF1EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_Lj61k3F1EfGSdutSzYCueA" type="5006"/>
@@ -1401,7 +1622,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_Lj61lnF1EfGSdutSzYCueA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_Lj61kXF1EfGSdutSzYCueA" fontName="Ubuntu" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lj61knF1EfGSdutSzYCueA" x="951" y="390" width="158"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lj61knF1EfGSdutSzYCueA" x="1125" y="390" width="158"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_WFkPYHF1EfGSdutSzYCueA" type="2002" element="_WFaeYHF1EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_WFkPY3F1EfGSdutSzYCueA" type="5006"/>
@@ -1410,7 +1631,34 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_WFkPZnF1EfGSdutSzYCueA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_WFkPYXF1EfGSdutSzYCueA" fontName="Ubuntu" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WFkPYnF1EfGSdutSzYCueA" x="686" y="390"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WFkPYnF1EfGSdutSzYCueA" x="860" y="390"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_0K9XgHVYEfGWtqxyF44-aA" type="2002" element="_0KrDoHVYEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_0K9-kHVYEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_0K-loHVYEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_0K-loXVYEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_0K-lonVYEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_0K9XgXVYEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0K9XgnVYEfGWtqxyF44-aA" x="690" y="280"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_k4cgoHVhEfGWtqxyF44-aA" type="2002" element="_k4PsUHVhEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_k4dHsHVhEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_k4dHsXVhEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_k4dHsnVhEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_k4dHs3VhEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_k4cgoXVhEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_k4cgonVhEfGWtqxyF44-aA" x="172" y="170" width="150" height="70"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_7_vMUHVhEfGWtqxyF44-aA" type="2002" element="_7_kNMHVhEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_7_vMU3VhEfGWtqxyF44-aA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_7_vzYHVhEfGWtqxyF44-aA" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_7_vzYXVhEfGWtqxyF44-aA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_7_vzYnVhEfGWtqxyF44-aA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_7_vMUXVhEfGWtqxyF44-aA" fontName="Ubuntu" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7_vMUnVhEfGWtqxyF44-aA" x="172" y="400"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_GYOjInDNEfGrDu9IuN02tw"/>
         <edges xmi:type="notation:Edge" xmi:id="_paKEMHVUEfGWtqxyF44-aA" type="4001" element="_pZcSgHVUEfGWtqxyF44-aA" source="_WFkPYHF1EfGSdutSzYCueA" target="_Lj61kHF1EfGSdutSzYCueA">
@@ -1442,127 +1690,143 @@
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_v_7eUXVUEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_v_7eUnVUEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_v_7eU3VUEfGWtqxyF44-aA" points="[0, 0, -117, 0]$[117, 0, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_v_7eWnVUEfGWtqxyF44-aA" id="(1.0,0.5)"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_v_7eWnVUEfGWtqxyF44-aA" id="(1.3933333333333333,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_v_7eW3VUEfGWtqxyF44-aA" id="(0.0,0.5)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_1RQOAHVUEfGWtqxyF44-aA" type="4001" element="_1Q96IHVUEfGWtqxyF44-aA" source="_HbfW8HDNEfGrDu9IuN02tw" target="_WFkPYHF1EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_1RQOBHVUEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOBXVUEfGWtqxyF44-aA" x="-2" y="-51"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOBXVUEfGWtqxyF44-aA" x="8" y="-50"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_1RQOBnVUEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOB3VUEfGWtqxyF44-aA" x="-14" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOB3VUEfGWtqxyF44-aA" x="-16" y="9"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_1RQOCHVUEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOCXVUEfGWtqxyF44-aA" x="-77" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1RQOCXVUEfGWtqxyF44-aA" x="-79" y="9"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_1RQOAXVUEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_1RQOAnVUEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1RQOA3VUEfGWtqxyF44-aA" points="[0, 0, -1, -152]$[1, 152, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1RQOCnVUEfGWtqxyF44-aA" id="(0.5,1.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1RQ1EHVUEfGWtqxyF44-aA" id="(0.5,0.0)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_P8jzAHVVEfGWtqxyF44-aA" type="4001" element="_P8VwkHVVEfGWtqxyF44-aA" source="_v9yAAHF0EfGSdutSzYCueA" target="_HbfW8HDNEfGrDu9IuN02tw">
-          <children xmi:type="notation:Node" xmi:id="_P8jzBHVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_P8jzBXVVEfGWtqxyF44-aA" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_P8jzBnVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_P8jzB3VVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_P8jzCHVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_P8jzCXVVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_P8jzAXVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_P8jzAnVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_P8jzA3VVEfGWtqxyF44-aA" points="[0, 0, -78, 0]$[78, 0, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_P8kaEHVVEfGWtqxyF44-aA" id="(1.0,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_P8kaEXVVEfGWtqxyF44-aA" id="(0.0,0.5)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_QqU38HVVEfGWtqxyF44-aA" type="4001" element="_QqGOcHVVEfGWtqxyF44-aA" source="_56tjMHF0EfGSdutSzYCueA" target="_HbfW8HDNEfGrDu9IuN02tw">
-          <children xmi:type="notation:Node" xmi:id="_QqVfAHVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QqVfAXVVEfGWtqxyF44-aA" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_QqVfAnVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QqVfA3VVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_QqVfBHVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QqVfBXVVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_QqU38XVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_QqU38nVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_QqU383VVEfGWtqxyF44-aA" points="[0, 0, -78, 90]$[78, -90, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_QqVfBnVVEfGWtqxyF44-aA" id="(1.0,0.4411764705882353)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_QqVfB3VVEfGWtqxyF44-aA" id="(0.0,0.7352941176470589)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_RQZZcHVVEfGWtqxyF44-aA" type="4001" element="_RQKI4HVVEfGWtqxyF44-aA" source="_FLmooHF1EfGSdutSzYCueA" target="_HbfW8HDNEfGrDu9IuN02tw">
-          <children xmi:type="notation:Node" xmi:id="_RQaAgHVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RQaAgXVVEfGWtqxyF44-aA" x="2" y="-11"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_RQaAgnVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RQaAg3VVEfGWtqxyF44-aA" x="-1" y="9"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_RQaAhHVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RQaAhXVVEfGWtqxyF44-aA" x="-1" y="9"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_RQZZcXVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_RQZZcnVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_RQZZc3VVEfGWtqxyF44-aA" points="[0, 0, -95, 196]$[94, -192, -1, 4]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RQaAhnVVEfGWtqxyF44-aA" id="(1.0,0.5882352941176471)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_RQaAh3VVEfGWtqxyF44-aA" id="(0.11333333333333333,0.9411764705882353)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_Xz0DIHVVEfGWtqxyF44-aA" type="4001" element="_XznO0HVVEfGWtqxyF44-aA" source="_HHKswHDNEfGrDu9IuN02tw" target="_v9yAAHF0EfGSdutSzYCueA">
-          <children xmi:type="notation:Node" xmi:id="_Xz0DJHVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xz0DJXVVEfGWtqxyF44-aA" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_Xz0DJnVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xz0DJ3VVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_Xz0qMHVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xz0qMXVVEfGWtqxyF44-aA" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Xz0DIXVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_Xz0DInVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Xz0DI3VVEfGWtqxyF44-aA" points="[0, 0, -79, 80]$[79, -80, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Xz0qMnVVEfGWtqxyF44-aA" id="(1.0,0.29411764705882354)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Xz0qM3VVEfGWtqxyF44-aA" id="(0.0,0.7352941176470589)"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1RQOA3VUEfGWtqxyF44-aA" points="[2, 0, 0, -156]$[2, 151, 0, -5]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1RQOCnVUEfGWtqxyF44-aA" id="(0.6966666666666667,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1RQ1EHVUEfGWtqxyF44-aA" id="(0.7027027027027027,0.058823529411764705)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_YbXLUHVVEfGWtqxyF44-aA" type="4001" element="_YbJv8HVVEfGWtqxyF44-aA" source="_HHKswHDNEfGrDu9IuN02tw" target="_56tjMHF0EfGSdutSzYCueA">
           <children xmi:type="notation:Node" xmi:id="_YbXyYHVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyYXVVEfGWtqxyF44-aA" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyYXVVEfGWtqxyF44-aA" x="24" y="-10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_YbXyYnVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyY3VVEfGWtqxyF44-aA" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyY3VVEfGWtqxyF44-aA" x="29" y="10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_YbXyZHVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyZXVVEfGWtqxyF44-aA" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YbXyZXVVEfGWtqxyF44-aA" x="4" y="10"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_YbXLUXVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_YbXLUnVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YbXLU3VVEfGWtqxyF44-aA" points="[0, 0, -79, 0]$[79, 0, 0, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YbXLU3VVEfGWtqxyF44-aA" points="[0, 0, -120, 0]$[120, 0, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YbXyZnVVEfGWtqxyF44-aA" id="(1.0,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YbXyZ3VVEfGWtqxyF44-aA" id="(0.0,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_ZCqb4HVVEfGWtqxyF44-aA" type="4001" element="_ZCcZcHVVEfGWtqxyF44-aA" source="_HHKswHDNEfGrDu9IuN02tw" target="_FLmooHF1EfGSdutSzYCueA">
-          <children xmi:type="notation:Node" xmi:id="_ZCqb5HVVEfGWtqxyF44-aA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZCqb5XVVEfGWtqxyF44-aA" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_3kjwkHVYEfGWtqxyF44-aA" type="4001" element="_RQKI4HVVEfGWtqxyF44-aA" source="_FLmooHF1EfGSdutSzYCueA" target="_0K9XgHVYEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_3kkXoHVYEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3kkXoXVYEfGWtqxyF44-aA" x="14" y="-3"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_ZCqb5nVVEfGWtqxyF44-aA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZCqb53VVEfGWtqxyF44-aA" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_3kkXonVYEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3kkXo3VYEfGWtqxyF44-aA" x="-13" y="-2"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_ZCqb6HVVEfGWtqxyF44-aA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZCqb6XVVEfGWtqxyF44-aA" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_3kkXpHVYEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3kkXpXVYEfGWtqxyF44-aA" x="-12" y="-5"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ZCqb4XVVEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_ZCqb4nVVEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZCqb43VVEfGWtqxyF44-aA" points="[0, 0, -79, -70]$[79, 70, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZCrC8HVVEfGWtqxyF44-aA" id="(1.0,0.7352941176470589)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZCrC8XVVEfGWtqxyF44-aA" id="(0.0,0.14705882352941177)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_3kjwkXVYEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_3kjwknVYEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_3kjwk3VYEfGWtqxyF44-aA" points="[0, 0, -109, 100]$[100, -92, -9, 8]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3kmM0HVYEfGWtqxyF44-aA" id="(1.0,0.5882352941176471)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_3kmM0XVYEfGWtqxyF44-aA" id="(0.06756756756756757,0.8823529411764706)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_4IMCEHVYEfGWtqxyF44-aA" type="4001" element="_QqGOcHVVEfGWtqxyF44-aA" source="_56tjMHF0EfGSdutSzYCueA" target="_0K9XgHVYEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_4IMCFHVYEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4IMCFXVYEfGWtqxyF44-aA" x="7" y="-4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4IMCFnVYEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4IMCF3VYEfGWtqxyF44-aA" x="-13" y="2"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4IMCGHVYEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4IMCGXVYEfGWtqxyF44-aA" x="-13" y="3"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_4IMCEXVYEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_4IMCEnVYEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4IMCE3VYEfGWtqxyF44-aA" points="[0, 0, -103, -1]$[99, 0, -4, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4IMpIHVYEfGWtqxyF44-aA" id="(1.0,0.4411764705882353)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4IMpIXVYEfGWtqxyF44-aA" id="(0.02702702702702703,0.45588235294117646)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_4uRxsHVYEfGWtqxyF44-aA" type="4001" element="_P8VwkHVVEfGWtqxyF44-aA" source="_v9yAAHF0EfGSdutSzYCueA" target="_0K9XgHVYEfGWtqxyF44-aA">
+          <children xmi:type="notation:Node" xmi:id="_4uSYwnVYEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uSYw3VYEfGWtqxyF44-aA" x="2" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4uSYxHVYEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uSYxXVYEfGWtqxyF44-aA" x="-7" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_4uSYxnVYEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uSYx3VYEfGWtqxyF44-aA" x="-7" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_4uRxsXVYEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_4uSYwHVYEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4uSYwXVYEfGWtqxyF44-aA" points="[0, 0, -122, -87]$[106, 76, -16, -11]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4uS_0HVYEfGWtqxyF44-aA" id="(1.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4uS_0XVYEfGWtqxyF44-aA" id="(0.1554054054054054,0.16176470588235295)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_OwOl8HVZEfGWtqxyF44-aA" type="4001" element="_Ov_8cHVZEfGWtqxyF44-aA" source="_0K9XgHVYEfGWtqxyF44-aA" target="_HbfW8HDNEfGrDu9IuN02tw">
+          <children xmi:type="notation:Node" xmi:id="_OwOl9HVZEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OwOl9XVZEfGWtqxyF44-aA" x="-51" y="-14"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_OwOl9nVZEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OwOl93VZEfGWtqxyF44-aA" x="-2" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_OwOl-HVZEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OwOl-XVZEfGWtqxyF44-aA" y="5"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_OwOl8XVZEfGWtqxyF44-aA" routing="Rectilinear" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_OwOl8nVZEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_OwOl83VZEfGWtqxyF44-aA" points="[44, -3, -98, 43]$[44, -24, -98, 22]$[173, -24, 31, 22]$[173, -45, 31, 1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_OwPNAHVZEfGWtqxyF44-aA" id="(0.42567567567567566,0.04411764705882353)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_OwPNAXVZEfGWtqxyF44-aA" id="(0.24666666666666667,0.9852941176470589)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7VGT4HVhEfGWtqxyF44-aA" type="4001" element="_XznO0HVVEfGWtqxyF44-aA" source="_k4cgoHVhEfGWtqxyF44-aA" target="_v9yAAHF0EfGSdutSzYCueA">
+          <children xmi:type="notation:Node" xmi:id="_7VG68HVhEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7VG68XVhEfGWtqxyF44-aA" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7VG68nVhEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7VG683VhEfGWtqxyF44-aA" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7VG69HVhEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7VG69XVhEfGWtqxyF44-aA" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7VGT4XVhEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7VGT4nVhEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7VGT43VhEfGWtqxyF44-aA" points="[17, 10, -120, 0]$[137, 10, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7VG69nVhEfGWtqxyF44-aA" id="(0.8851351351351351,0.5882352941176471)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7VG693VhEfGWtqxyF44-aA" id="(0.0,0.7352941176470589)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_AAMKAHViEfGWtqxyF44-aA" type="4001" element="_ZCcZcHVVEfGWtqxyF44-aA" source="_7_vMUHVhEfGWtqxyF44-aA" target="_FLmooHF1EfGSdutSzYCueA">
+          <children xmi:type="notation:Node" xmi:id="_AAMKBHViEfGWtqxyF44-aA" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AAMKBXViEfGWtqxyF44-aA" x="-4" y="-11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_AAMKBnViEfGWtqxyF44-aA" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AAMKB3ViEfGWtqxyF44-aA" x="1" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_AAMKCHViEfGWtqxyF44-aA" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AAMKCXViEfGWtqxyF44-aA" x="1" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_AAMKAXViEfGWtqxyF44-aA" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_AAMKAnViEfGWtqxyF44-aA" fontColor="16777215" fontName="Ubuntu" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_AAMKA3ViEfGWtqxyF44-aA" points="[13, -1, -119, 0]$[129, -1, -3, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AAMxEHViEfGWtqxyF44-aA" id="(0.9144736842105263,0.5735294117647058)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AAMxEXViEfGWtqxyF44-aA" id="(0.019867549668874173,0.5588235294117647)"/>
         </edges>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_GYPKMHDNEfGrDu9IuN02tw" source="DANNOTATION_CUSTOMIZATION_KEY">
       <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_GYPKMXDNEfGrDu9IuN02tw"/>
     </ownedAnnotationEntries>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_HHDYAHDNEfGrDu9IuN02tw" name="Sensar Estados de Subsistemas" outgoingEdges="_XznO0HVVEfGWtqxyF44-aA _YbJv8HVVEfGWtqxyF44-aA _ZCcZcHVVEfGWtqxyF44-aA">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_HHDYAHDNEfGrDu9IuN02tw" name="Sensar Sistema de Fluidos" outgoingEdges="_YbJv8HVVEfGWtqxyF44-aA">
       <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#d5ccca16-cc43-4472-a432-ca234be91d81"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#d5ccca16-cc43-4472-a432-ca234be91d81"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1573,7 +1837,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_HbW0EHDNEfGrDu9IuN02tw" name="Diagnosticar Anomalías" outgoingEdges="_v_pxgHVUEfGWtqxyF44-aA _1Q96IHVUEfGWtqxyF44-aA" incomingEdges="_P8VwkHVVEfGWtqxyF44-aA _QqGOcHVVEfGWtqxyF44-aA _RQKI4HVVEfGWtqxyF44-aA">
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_HbW0EHDNEfGrDu9IuN02tw" name="Capturar y Diagnosticar Anomalías" outgoingEdges="_v_pxgHVUEfGWtqxyF44-aA _1Q96IHVUEfGWtqxyF44-aA" incomingEdges="_Ov_8cHVZEfGWtqxyF44-aA">
       <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#a53fb068-dbef-455b-83ba-94eabbd1d410"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#a53fb068-dbef-455b-83ba-94eabbd1d410"/>
       <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -1672,7 +1936,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1Q96IHVUEfGWtqxyF44-aA" name="Trama de anomalías" sourceNode="_HbW0EHDNEfGrDu9IuN02tw" targetNode="_WFaeYHF1EfGSdutSzYCueA" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1Q96IHVUEfGWtqxyF44-aA" name="Trama resultante" sourceNode="_HbW0EHDNEfGrDu9IuN02tw" targetNode="_WFaeYHF1EfGSdutSzYCueA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#e99edc7e-ddc3-477b-96bc-b2eb5f0489c9"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#e99edc7e-ddc3-477b-96bc-b2eb5f0489c9"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1Q-hMHVUEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1683,7 +1947,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_P8VwkHVVEfGWtqxyF44-aA" name="Interaction 4" sourceNode="_v9oPAHF0EfGSdutSzYCueA" targetNode="_HbW0EHDNEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_P8VwkHVVEfGWtqxyF44-aA" name="Interaction 4" sourceNode="_v9oPAHF0EfGSdutSzYCueA" targetNode="_0KrDoHVYEfGWtqxyF44-aA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#513e2c0d-c23f-4a5a-a67e-dd2b8db98965"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#513e2c0d-c23f-4a5a-a67e-dd2b8db98965"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_P8WXoHVVEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1694,7 +1958,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_QqGOcHVVEfGWtqxyF44-aA" name="Interaction 5" sourceNode="_56lnYHF0EfGSdutSzYCueA" targetNode="_HbW0EHDNEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_QqGOcHVVEfGWtqxyF44-aA" name="Interaction 5" sourceNode="_56lnYHF0EfGSdutSzYCueA" targetNode="_0KrDoHVYEfGWtqxyF44-aA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#3ae01f4b-f0ef-4e9f-bd98-2abd4c4f3f6b"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#3ae01f4b-f0ef-4e9f-bd98-2abd4c4f3f6b"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_QqG1gHVVEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1705,7 +1969,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_RQKI4HVVEfGWtqxyF44-aA" name="Interaction 6" sourceNode="_FLes0HF1EfGSdutSzYCueA" targetNode="_HbW0EHDNEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_RQKI4HVVEfGWtqxyF44-aA" name="Interaction 6" sourceNode="_FLes0HF1EfGSdutSzYCueA" targetNode="_0KrDoHVYEfGWtqxyF44-aA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#4affb1dc-66f4-4cf7-98a8-42eead236af1"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#4affb1dc-66f4-4cf7-98a8-42eead236af1"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_RQKv8HVVEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1716,7 +1980,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_XznO0HVVEfGWtqxyF44-aA" name="Interaction 7" sourceNode="_HHDYAHDNEfGrDu9IuN02tw" targetNode="_v9oPAHF0EfGSdutSzYCueA" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_XznO0HVVEfGWtqxyF44-aA" name="Interaction 7" sourceNode="_k4PsUHVhEfGWtqxyF44-aA" targetNode="_v9oPAHF0EfGSdutSzYCueA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#4bcc797a-cd2b-4bd5-9bfc-1d019855acd1"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#4bcc797a-cd2b-4bd5-9bfc-1d019855acd1"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_XznO0XVVEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1738,7 +2002,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ZCcZcHVVEfGWtqxyF44-aA" name="Interaction 9" sourceNode="_HHDYAHDNEfGrDu9IuN02tw" targetNode="_FLes0HF1EfGSdutSzYCueA" beginLabel="." endLabel=".">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_ZCcZcHVVEfGWtqxyF44-aA" name="Interaction 9" sourceNode="_7_kNMHVhEfGWtqxyF44-aA" targetNode="_FLes0HF1EfGSdutSzYCueA" beginLabel="." endLabel=".">
       <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#40076630-01e7-4dd9-b254-35864119c325"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#40076630-01e7-4dd9-b254-35864119c325"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_ZCcZcXVVEfGWtqxyF44-aA" strokeColor="91,64,64">
@@ -1748,6 +2012,51 @@
         <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_ZCcZc3VVEfGWtqxyF44-aA" labelColor="255,255,255"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_0KrDoHVYEfGWtqxyF44-aA" name="Armar trama HK" outgoingEdges="_Ov_8cHVZEfGWtqxyF44-aA" incomingEdges="_RQKI4HVVEfGWtqxyF44-aA _QqGOcHVVEfGWtqxyF44-aA _P8VwkHVVEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7cf2156e-57fa-439e-b501-a28830ae213b"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7cf2156e-57fa-439e-b501-a28830ae213b"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_0KrDoXVYEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ov_8cHVZEfGWtqxyF44-aA" name="Trama de HK" sourceNode="_0KrDoHVYEfGWtqxyF44-aA" targetNode="_HbW0EHDNEfGrDu9IuN02tw" beginLabel="." endLabel=".">
+      <target xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#273a60f9-a418-4cc3-95d8-5da680cb8668"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.fa:FunctionalExchange" href="Avionica.capella#273a60f9-a418-4cc3-95d8-5da680cb8668"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_OwAjgHVZEfGWtqxyF44-aA" routingStyle="manhattan" strokeColor="91,64,64">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']/@style"/>
+        <beginLabelStyle xmi:type="diagram:BeginLabelStyle" uid="_OwAjgXVZEfGWtqxyF44-aA" labelColor="255,255,255"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_OwAjg3VZEfGWtqxyF44-aA" labelColor="91,64,64"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_OwAjgnVZEfGWtqxyF44-aA" labelColor="255,255,255"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@edgeMappings[name='OAIB%20Interaction']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_k4PsUHVhEfGWtqxyF44-aA" name="Sensar de Motor" outgoingEdges="_XznO0HVVEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#eade6d91-5373-4109-8a35-adc6f8217d07"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#eade6d91-5373-4109-8a35-adc6f8217d07"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_k4QTYHVhEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_7_kNMHVhEfGWtqxyF44-aA" name="Sensar sistema de potencia" outgoingEdges="_ZCcZcHVVEfGWtqxyF44-aA">
+      <target xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7090ed3f-249f-4309-9d04-a3c496619a5c"/>
+      <semanticElements xmi:type="org.polarsys.capella.core.data.oa:OperationalActivity" href="Avionica.capella#7090ed3f-249f-4309-9d04-a3c496619a5c"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_7_kNMXVhEfGWtqxyF44-aA" borderSize="1" borderSizeComputationExpression="1" borderColor="91,64,64" backgroundStyle="GradientTopToBottom" backgroundColor="255,255,197" foregroundColor="247,218,116">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@defaultLayer/@containerMappings[name='OAIB%20Operational%20Activity']"/>
     </ownedDiagramElements>
     <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']"/>
     <currentConcern xmi:type="concern:ConcernDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/oa.odesign#//@ownedViewpoints[name='Operational%20Analysis']/@ownedRepresentations[name='Operational%20Activity%20Interaction%20Blank']/@concerns/@ownedConcernDescriptions.0"/>
